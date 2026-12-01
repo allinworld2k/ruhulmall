@@ -25,6 +25,11 @@
   ],
   "users": [
     {
+      "hwId": "AC7787BBF9",
+      "name": "Naime vaipro",
+      "blocked": false
+    },
+    {
       "hwId": "6612EDCA08",
       "name": "@Jibon13111",
       "blocked": false
