@@ -27,6 +27,8 @@
     "92C6F1E33E",
     "84286FDFE5",
     "C4C3688303",
+    "125E7A8D25",
+    "5A9A532CB9",
     "46D5E3A421",
     "8815858616",
     "EB5A43C6E2",
@@ -242,12 +244,12 @@
     {
       "hwId": "125E7A8D25",
       "name": "@Hasibvai71",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "5A9A532CB9",
       "name": "@mrmiabhai786",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "46D5E3A421",
