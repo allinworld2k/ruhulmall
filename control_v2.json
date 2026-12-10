@@ -26,6 +26,7 @@
     "FE939D0821",
     "92C6F1E33E",
     "84286FDFE5",
+    "C4C3688303",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -210,7 +211,7 @@
     {
       "hwId": "C4C3688303",
       "name": "@P_Rsabbir012",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "3EB7D5E3B9",
