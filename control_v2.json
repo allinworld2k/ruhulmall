@@ -32,6 +32,7 @@
     "BA4A4C8FAD",
     "D1E4CB5372",
     "C1F30B8F40",
+    "C10EE8C8C9",
     "125E7A8D25",
     "5A9A532CB9",
     "46D5E3A421",
@@ -244,7 +245,7 @@
     {
       "hwId": "C10EE8C8C9",
       "name": "@Kirito_X69",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "125E7A8D25",
