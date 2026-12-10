@@ -11,6 +11,7 @@
     "FEA9877280",
     "05D8CC4F31",
     "1A1BB1A9EB",
+    "0AC2B5EAC0",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -115,7 +116,7 @@
     {
       "hwId": "0AC2B5EAC0",
       "name": "@OnlySaport1009",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "CD5BECD912",
