@@ -6,6 +6,7 @@
   "blocked_users": [
     "D9C1D90BC0",
     "253C7284E1",
+    "6B15F5294A",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -85,7 +86,7 @@
     {
       "hwId": "6B15F5294A",
       "name": "6B15F5294A",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "8D3950E582",
