@@ -8,6 +8,8 @@
     "253C7284E1",
     "6B15F5294A",
     "8D3950E582",
+    "FEA9877280",
+    "05D8CC4F31",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -97,12 +99,12 @@
     {
       "hwId": "FEA9877280",
       "name": "@Waassup_SH",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "05D8CC4F31",
       "name": "@Nai1616",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "1A1BB1A9EB",
