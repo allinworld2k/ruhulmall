@@ -30,6 +30,7 @@
     "C4C3688303",
     "3EB7D5E3B9",
     "BA4A4C8FAD",
+    "D1E4CB5372",
     "125E7A8D25",
     "5A9A532CB9",
     "46D5E3A421",
@@ -232,7 +233,7 @@
     {
       "hwId": "D1E4CB5372",
       "name": "@Buka_saly",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "C1F30B8F40",
