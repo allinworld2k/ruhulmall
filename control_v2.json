@@ -27,6 +27,7 @@
     "92C6F1E33E",
     "84286FDFE5",
     "C4C3688303",
+    "46D5E3A421",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -251,7 +252,7 @@
     {
       "hwId": "46D5E3A421",
       "name": "@csbaizid",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "8815858616",
