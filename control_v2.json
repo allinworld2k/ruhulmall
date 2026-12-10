@@ -7,6 +7,7 @@
     "D9C1D90BC0",
     "253C7284E1",
     "6B15F5294A",
+    "8D3950E582",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -91,7 +92,7 @@
     {
       "hwId": "8D3950E582",
       "name": "@Arjuo68",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "FEA9877280",
