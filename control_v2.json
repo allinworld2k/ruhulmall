@@ -18,6 +18,8 @@
     "BC8AA8AC10",
     "FE64C49EA9",
     "F93B861238",
+    "1ACD7A2A04",
+    "0A383833A3",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -157,12 +159,12 @@
     {
       "hwId": "1ACD7A2A04",
       "name": "@Hamim9944",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "0A383833A3",
       "name": "@shohanurm",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "03A342B94F",
