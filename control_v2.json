@@ -13,6 +13,7 @@
     "1A1BB1A9EB",
     "0AC2B5EAC0",
     "CD5BECD912",
+    "DC80266CBA",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -127,7 +128,7 @@
     {
       "hwId": "DC80266CBA",
       "name": "@sohag123488",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "DE5FA15D31",
