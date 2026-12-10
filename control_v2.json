@@ -12,6 +12,7 @@
     "05D8CC4F31",
     "1A1BB1A9EB",
     "0AC2B5EAC0",
+    "CD5BECD912",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -121,7 +122,7 @@
     {
       "hwId": "CD5BECD912",
       "name": "+8801758132182",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "DC80266CBA",
