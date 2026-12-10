@@ -39,6 +39,7 @@
     "8815858616",
     "9080C4A057",
     "AA34B890D2",
+    "CE137661F3",
     "EB5A43C6E2",
     "D2A33DCE7D",
     "1FA20BE56E",
@@ -282,7 +283,7 @@
     {
       "hwId": "CE137661F3",
       "name": "@rajuvi07",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "8046BE7CD0",
