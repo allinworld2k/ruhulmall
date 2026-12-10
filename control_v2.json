@@ -38,6 +38,7 @@
     "46D5E3A421",
     "8815858616",
     "9080C4A057",
+    "AA34B890D2",
     "EB5A43C6E2",
     "D2A33DCE7D",
     "1FA20BE56E",
@@ -276,7 +277,7 @@
     {
       "hwId": "AA34B890D2",
       "name": "@rubelvai198",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "CE137661F3",
