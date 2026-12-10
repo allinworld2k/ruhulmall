@@ -26,6 +26,7 @@
     "FE939D0821",
     "92C6F1E33E",
     "84286FDFE5",
+    "17EE7D70B3",
     "C4C3688303",
     "125E7A8D25",
     "5A9A532CB9",
@@ -209,7 +210,7 @@
     {
       "hwId": "17EE7D70B3",
       "name": "@Muradkng",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "C4C3688303",
