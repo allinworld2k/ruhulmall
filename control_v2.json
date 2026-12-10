@@ -20,6 +20,9 @@
     "F93B861238",
     "1ACD7A2A04",
     "0A383833A3",
+    "03A342B94F",
+    "4E6183E247",
+    "AA9693BAC1",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -169,17 +172,17 @@
     {
       "hwId": "03A342B94F",
       "name": "@Saydul_admin",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "4E6183E247",
       "name": "@A_R_S_R_A_A",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "AA9693BAC1",
       "name": "@Pankaj11pk",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "FE939D0821",
