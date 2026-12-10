@@ -16,6 +16,7 @@
     "DC80266CBA",
     "DE5FA15D31",
     "BC8AA8AC10",
+    "FE64C49EA9",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -145,7 +146,7 @@
     {
       "hwId": "FE64C49EA9",
       "name": "+8801342263978",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "F93B861238",
