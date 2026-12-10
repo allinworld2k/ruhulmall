@@ -6,6 +6,7 @@
   "blocked_users": [
     "8815858616",
     "EB5A43C6E2",
+    "D2A33DCE7D",
     "1FA20BE56E",
     "5E63C3AC74",
     "C4BC0F0C76",
@@ -282,7 +283,7 @@
     {
       "hwId": "D2A33DCE7D",
       "name": "@sm_shipon_pro",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "1FA20BE56E",
