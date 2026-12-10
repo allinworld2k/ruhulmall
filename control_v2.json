@@ -14,6 +14,8 @@
     "0AC2B5EAC0",
     "CD5BECD912",
     "DC80266CBA",
+    "DE5FA15D31",
+    "BC8AA8AC10",
     "8815858616",
     "EB5A43C6E2",
     "D2A33DCE7D",
@@ -133,12 +135,12 @@
     {
       "hwId": "DE5FA15D31",
       "name": "@ASHIK_6T9X",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "BC8AA8AC10",
       "name": "@Shehab_4439",
-      "blocked": false
+      "blocked": true
     },
     {
       "hwId": "FE64C49EA9",
