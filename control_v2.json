@@ -60,6 +60,11 @@
   ],
   "users": [
     {
+      "hwId": "D724F24F2C",
+      "name": "@Xhohag",
+      "blocked": false
+    },
+    {
       "hwId": "B45DC51166",
       "name": "@Siamahmed9065",
       "blocked": false
