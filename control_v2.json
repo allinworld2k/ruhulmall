@@ -4,7 +4,6 @@
   "message": "এই অ্যাপসটি আপডেট হওয়ার কারণে সাময়িকভাবে বন্ধ আছে। পুনরায় চালু করতে অ্যাডমিনের সাথে যোগাযোগ করুন।",
   "telegram": "https:\/\/t.me\/ruhuldevbot",
   "blocked_users": [
-    "D9C1D90BC0",
     "253C7284E1",
     "6B15F5294A",
     "8D3950E582",
@@ -61,6 +60,11 @@
   ],
   "users": [
     {
+      "hwId": "D9C1D90BC0",
+      "name": "@rakibuld",
+      "blocked": false
+    },
+    {
       "hwId": "19F0356A02",
       "name": "@Rayhan_9945",
       "blocked": false
@@ -104,11 +108,6 @@
       "hwId": "9A27E7581A",
       "name": "admin",
       "blocked": false
-    },
-    {
-      "hwId": "D9C1D90BC0",
-      "name": "@rakibuld",
-      "blocked": true
     },
     {
       "hwId": "253C7284E1",
